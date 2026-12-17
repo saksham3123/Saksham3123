@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 210">
+<title>Mountain Journey · Four rooms</title>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#12141e"/><stop offset="1" stop-color="#a44325"/></linearGradient><radialGradient id="sun"><stop stop-color="#fca24d" stop-opacity=".56"/><stop offset="1" stop-color="#f97333" stop-opacity="0"/></radialGradient></defs>
+<rect width="1120" height="210" rx="12" fill="url(#sky)"/>
+<path fill="#382228" d="M0 81L55 53 111 92 226 42 295 74 367 56 513 113 590 68 629 81 788 26 930 96 1050 57 1120 80V180H0Z"/>
+<path fill="#18171d" d="M0 117L99 88 187 109 300 71 461 129 564 96 682 125 780 105 852 65 972 115 1120 77V198Q1120 210 1108 210H12Q0 210 0 198Z"/>
+<path d="M140 119H980" stroke="#c98e5d" stroke-dasharray="3 6"/>
+<style>@keyframes glow{50%{opacity:.42}}@media(prefers-reduced-motion:no-preference){.light{animation:glow 4s ease-in-out infinite}}</style>
+<g transform="translate(140 67)" text-anchor="middle">
+<circle class="light" style="animation-delay:-0s" r="73" fill="url(#sun)"/>
+<g stroke="#ffd596" stroke-width="3" stroke-linecap="round" fill="none"><path d="M-32 -17 Q0 -10 32 -17 M-28 -5 H28 M-19 -14 L-22 23 M19 -14 L22 23 M0 -14 V-6"/></g>
+<path fill="#fb9851" d="M0 45L7 52 0 59 -7 52Z"/>
+<text y="96" font-family="Georgia,serif" font-size="28" fill="#fff1d5">Records Hall</text>
+<text y="122" font-size="14" letter-spacing="2" font-family="monospace" fill="#eda77b">01</text></g>
+<g transform="translate(420 67)" text-anchor="middle">
+<circle class="light" style="animation-delay:-1s" r="73" fill="url(#sun)"/>
+<g stroke="#ffd596" stroke-width="3" stroke-linecap="round" fill="none"><circle cy="-4" r="19"/><ellipse rx="11" ry="20" cy="-4" transform="rotate(-32)"/><path d="M-20 21 H20 M0 10 V21 M-26 8 L26 -10 M-6 -21 L6 16"/></g>
+<path fill="#fb9851" d="M0 45L7 52 0 59 -7 52Z"/>
+<text y="96" font-family="Georgia,serif" font-size="28" fill="#fff1d5">Observatory</text>
+<text y="122" font-size="14" letter-spacing="2" font-family="monospace" fill="#eda77b">02</text></g>
+<g transform="translate(700 67)" text-anchor="middle">
+<circle class="light" style="animation-delay:-2s" r="73" fill="url(#sun)"/>
+<g stroke="#ffd596" stroke-width="3" stroke-linecap="round" fill="none"><path d="M-25 -5 H25 V19 H-25 Z M-25 -5 Q-25 -20 -12 -20 H12 Q25 -20 25 -5 M-14 -20 V19 M14 -20 V19 M0 -5 V5"/></g>
+<path fill="#fb9851" d="M0 45L7 52 0 59 -7 52Z"/>
+<text y="96" font-family="Georgia,serif" font-size="28" fill="#fff1d5">Treasury</text>
+<text y="122" font-size="14" letter-spacing="2" font-family="monospace" fill="#eda77b">03</text></g>
+<g transform="translate(980 67)" text-anchor="middle">
+<circle class="light" style="animation-delay:-3s" r="73" fill="url(#sun)"/>
+<g stroke="#ffd596" stroke-width="3" stroke-linecap="round" fill="none"><ellipse rx="20" ry="19"/><path d="M0 -32 V-20 M-10 -20 H10 M-10 18 H10 M0 18 V26 M-19 -6 H19 M-19 5 H19"/></g>
+<path fill="#fb9851" d="M0 45L7 52 0 59 -7 52Z"/>
+<text y="96" font-family="Georgia,serif" font-size="28" fill="#fff1d5">Lantern Gallery</text>
+<text y="122" font-size="14" letter-spacing="2" font-family="monospace" fill="#eda77b">04</text></g>
+</svg>
