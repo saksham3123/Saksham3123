@@ -1,22 +1,18 @@
-<a href="https://portfolio-seven-lyart-38.vercel.app/"><img src="./assets/mountain-journey.png" width="100%" alt="Saksham · Full-stack developer — Enter the Mountain Journey portfolio"></a>
+# Saksham · Full-stack developer
 
-<p align="center">
-  <a href="https://portfolio-seven-lyart-38.vercel.app/"><strong>Enter the castle ↗</strong></a>　 ·　 <a href="https://www.linkedin.com/in/saksham31203/">LinkedIn</a>　 ·　 <a href="mailto:saksham648@gmail.com">Email me</a>
-</p>
+I build web applications with **React, Node.js and PostgreSQL**. I like working across the stack, especially on problems involving permissions, real-time updates and data modelling.
 
-I’m **Saksham**, a full-stack developer in Delhi NCR. At **CyberSigma Consulting Services**, I built and deployed an HR platform that gives each company its own workspace. I’m especially interested in how backend decisions shape what people can do on screen.
+At **CyberSigma Consulting Services**, I built and deployed PeopleDesk, a multi-tenant HR platform. I worked on everything from company-level access controls to the workflows HR teams use for onboarding, leave approvals and payroll.
 
-I’m finishing my **B.Tech in IT at KIET** in 2027 and looking for **backend and full-stack roles**.
+**Delhi NCR** · B.Tech IT, KIET ’27 · Open to backend and full-stack roles
 
-## Four rooms, four projects
+[LinkedIn](https://www.linkedin.com/in/saksham31203/)　·　[Email](mailto:saksham648@gmail.com)　·　[More about me ↗](https://portfolio-seven-lyart-38.vercel.app/)
 
-I built [Mountain Journey](https://github.com/saksham3123/portfolio) with Three.js. Scroll across the bridge and the castle doors slide open. Each room introduces a project and the engineering question behind it.
-
-<a href="https://portfolio-seven-lyart-38.vercel.app/"><img src="./assets/passage.svg" width="100%" alt="Castle route from the Records Hall through the Observatory and Treasury to the Lantern Gallery"></a>
+## Selected projects
 
 ### 01　[PeopleDesk](https://github.com/saksham3123/HRMS_employee_management)　·　[Live demo ↗](https://hrms-employee-management.onrender.com/)
 
-**Who can approve a leave request?** The API checks company membership, permissions and reporting relationships. Two-stage approvals feed into attendance-based payroll and payslip generation.
+**Who can approve a leave request?** The API checks company membership, permissions and reporting relationships. HR teams can manage two-stage leave approvals and generate payslips from attendance records.
 
 <sub>React　/　Express　/　PostgreSQL　/　Prisma　/　Render</sub>
 
@@ -39,7 +35,7 @@ I built [Mountain Journey](https://github.com/saksham3123/portfolio) with Three.
 <sub>Socket.IO　/　MongoDB　/　Clerk　/　ImageKit　/　React</sub>
 
 <details>
-<summary><strong>Beyond the castle · more projects</strong></summary>
+<summary><strong>More projects</strong></summary>
 
 - [LeadDesk Mini](https://github.com/saksham3123/leaddesk-mini) — Lead capture, admin authentication and validation tests.
 - [Splitex](https://splitex-bill-spliting-app.vercel.app/) — Split a bill and share the breakdown with friends.
