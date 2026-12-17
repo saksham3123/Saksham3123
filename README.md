@@ -46,5 +46,53 @@ At **CyberSigma Consulting Services**, I built and deployed PeopleDesk, a multi-
 
 ---
 
-<p align="center"><strong>AWS Certified Cloud Practitioner</strong>　 ·　 300+ problems solved on LeetCode and GeeksforGeeks　 ·　 Adobe Hackathon Round 2</p>
-<p align="center"><a href="mailto:saksham648@gmail.com">saksham648@gmail.com</a></p>
+### 🏆 Achievements
+
+- ☁️ **AWS Certified Cloud Practitioner** (valid till 2029)
+- 🧩 300+ DSA problems solved on LeetCode & GeeksforGeeks
+- 🏆 Qualified for Round 2 of the Adobe Hackathon
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+**Databases & Cloud**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+
+**Languages**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+---
+
+### 🎯 Currently Focused On
+
+- Production-ready backends: auth, multi-tenancy, payments, background jobs
+- System design and scalable architecture
+- Integrating LLMs into real products, with fallbacks for reliability
+- Daily DSA practice
+
+---
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/saksham31203">Let's connect on LinkedIn</a> · <a href="mailto:saksham648@gmail.com">saksham648@gmail.com</a>
+</p>
